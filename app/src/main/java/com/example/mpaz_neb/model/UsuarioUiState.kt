@@ -1,12 +1,11 @@
 package com.example.mpaz_neb.model
 
-// Modelo principal que representa el estado del formulario del usuario
 data class UsuarioUiState(
     val nombre: String = "",
     val correo: String = "",
     val clave: String = "",
-    val direccion: String = "",
+    val rol: String = "ESTUDIANTE",
     val aceptaTerminos: Boolean = false,
+    val imagenUri: String? = null,
     val errores: UsuarioErrores = UsuarioErrores()
 )
-
